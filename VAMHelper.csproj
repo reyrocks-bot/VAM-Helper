@@ -6,7 +6,6 @@
     <Nullable>enable</Nullable>
     <UseWPF>true</UseWPF>
     <ApplicationIcon />
-    <StartupObject />
   </PropertyGroup>
 
 </Project>
